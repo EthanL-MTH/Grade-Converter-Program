@@ -43,7 +43,7 @@ def main():
     i = 1
     numStudents = int(input("How many student's marks are you doing: "))
     print("-------------------------------------------------------------------------------------------------------------------------------------------------")
-    while i <= numStudents:
+    for i in range(1, numStudents):
         studentMark = int(input(f"Input the {i} student's mark: "))  
         studentMark = validateStudentMark(studentMark)
         grade = convertMarkToGrade(studentMark)
