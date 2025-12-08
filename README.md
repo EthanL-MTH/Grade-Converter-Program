@@ -13,6 +13,9 @@ uBound7 = 79
 uBound8 = 89
 uBound9 = 100
 
+# List of bounds for the program
+boundList = [uBound1, uBound2, uBound3, uBound4, uBound5, uBound6, uBound7, uBound8, uBound9]
+
 # Range check
 def validateStudentMark(studentMark):
     while 1 > studentMark < 100:
@@ -23,26 +26,16 @@ def validateStudentMark(studentMark):
 
 # Mark -> Grade
 def convertMarkToGrade(studentMark):
+    i = 0
     if studentMark <= uBound0:
-        grade = 0
-    elif studentMark <= uBound1:
-        grade = 1
-    elif studentMark <= uBound2:
-        grade = 2
-    elif studentMark <= uBound3:
-        grade = 3
-    elif studentMark <= uBound4:
-        grade = 4
-    elif studentMark <= uBound5:
-        grade = 5
-    elif studentMark <= uBound6:
-        grade = 6
-    elif studentMark <= uBound7:
-        grade = 7
-    elif studentMark <= uBound8:
-        grade = 8
-    elif studentMark <= uBound9:
-        grade = 9
+        grade = "U"
+    else: 
+        while i <= 8:
+            if studentMark <= (boundList[i]):
+                grade = i+1
+                break
+            else:
+                i+=1
     return grade
 
 # Main program
